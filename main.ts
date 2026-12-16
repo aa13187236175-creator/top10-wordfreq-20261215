@@ -25,9 +25,9 @@ for (let i = 0; i <= buf.length; i++) {
   }
 }
 
-const ranked = [...counts.entries()]
-  .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0))
-  .slice(0, 10);
+const entries = [...counts.entries()];
+entries.sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+const ranked = entries.slice(0, 10);
 
 mkdirSync(outDir, { recursive: true });
 const body = ranked.map(([w, c]) => w + " " + c).join("\n");
