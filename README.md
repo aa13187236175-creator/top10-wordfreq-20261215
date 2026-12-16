@@ -1,5 +1,7 @@
 # top10-wordfreq-20261215
 
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636)
+
 Fastest top-10 word frequency in Node, for the make.fun sprint
 of the same name. One pass over the input buffer counts lowercase
 a-z words in a Map (exact for words like "constructor" and for
